@@ -1,0 +1,16 @@
+❌ Test failed: Error: Clicking search result "Rhapsody of the Seas | Cruise Ships | Royal Caribbean Cruises" failed: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByText('Rhapsody of the Seas | Cruise Ships | Royal Caribbean Cruises')
+    - locator resolved to <a href="https://www.royalcaribbean.com/cruise-ships/rhapsody-of-the-seas">Rhapsody of the Seas | Cruise Ships | Royal Carib…</a>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+    - element is visible, enabled and stable
+    - scrolling into view if needed
+    - done scrolling
+
+    at HomePage.clickRhapsodySearchResult (C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\pages\HomePage.ts:52:13)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at processImmediate (node:internal/timers:472:9)
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\tests\royal_carribean.spec.ts:35:5
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\workerMain.js:323:9
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\testInfo.js:320:11

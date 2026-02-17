@@ -1,0 +1,10 @@
+❌ Test failed: Error: Selecting 4 months and applying failed: locator.click: Test timeout of 120000ms exceeded.
+Call log:
+  - waiting for getByTestId('date-filter-button')
+
+    at FiltersPage.selectAny4MonthsAndApply (C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\pages\FiltersPage.ts:30:13)
+    at runNextTicks (node:internal/process/task_queues:64:5)
+    at processImmediate (node:internal/timers:472:9)
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\tests\royal_carribean.spec.ts:41:5
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\workerMain.js:323:9
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\testInfo.js:320:11

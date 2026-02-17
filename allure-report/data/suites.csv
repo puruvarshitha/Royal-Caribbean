@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","70970","test","chromium","2026-01-31","passed","2026-01-31","","royal_carribean.spec.ts","",""
+"","70761","test","firefox","2026-01-31","passed","2026-01-31","","royal_carribean.spec.ts","",""

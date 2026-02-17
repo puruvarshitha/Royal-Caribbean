@@ -1,0 +1,14 @@
+❌ Test failed: Error: Clicking search result "Rhapsody of the Seas | Cruise Ships | Royal Caribbean Cruises" failed: locator.click: Target page, context or browser has been closed
+Call log:
+  - waiting for getByText('Rhapsody of the Seas | Cruise Ships | Royal Caribbean Cruises')
+
+    at HomePage.clickRhapsodySearchResult (C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\pages\HomePage.ts:52:13)
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\tests\royal_carribean.spec.ts:35:5
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\workerMain.js:323:9
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\workerMain.js:321:7
+    at WorkerMain._runTest (C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\workerMain.js:296:5)
+    at WorkerMain.runTestGroup (C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\workerMain.js:196:11)
+    at process.<anonymous> (C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\common\process.js:72:22)

@@ -1,0 +1,11 @@
+ 
+{
+  "baseUrl": "https://www.royalcaribbean.com/alaska-cruises",
+  "searchPlaceholder": "Start your site search here",
+  "shipName": "Rhapsody of the Seas",
+  "shipResultText": "Rhapsody of the Seas | Cruise Ships | Royal Caribbean Cruises",
+  "resultsHeaderHasText": "Cruise Search Results",
+  "sortOptionXPath": "//*[@id=\"results-dropdown-sort\"]/div[2]/div/div/div/ul/li[2]"
+}
+ 
+ 

@@ -1,0 +1,5 @@
+❌ Test failed: Error: Navigate to https://www.royalcaribbean.com/alaska-cruises failed: page.waitForTimeout: Target page, context or browser has been closed
+    at HomePage.goto (C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\pages\HomePage.ts:12:13)
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\tests\royal_carribean.spec.ts:29:5
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\workerMain.js:323:9
+    at C:\Users\2464085\OneDrive - Cognizant\Desktop\Mini_Project Royal_Caribbean\node_modules\playwright\lib\worker\testInfo.js:320:11
